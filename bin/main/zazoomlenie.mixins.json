@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "team.laniakea.zazoomlenie.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "CameraMixin",
+    "EntityPortraitWidgetMixin",
+    "MouseHandlerAccessor",
+    "MouseHandlerMixin",
+    "OptionsMixin",
+    "ScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

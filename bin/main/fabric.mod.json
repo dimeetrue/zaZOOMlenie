@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "zazoomlenie",
+  "version": "${version}",
+  "name": "zaZOOMlenie",
+  "description": "Configurable, smooth zoom for gameplay and screens.",
+  "icon": "assets/zazoomlenie/icon.png",
+  "authors": [
+    "LaniakeaTeam"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "team.laniakea.zazoomlenie.ZaZOOMlenie"
+    ],
+    "modmenu": [
+      "team.laniakea.zazoomlenie.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "zazoomlenie.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
